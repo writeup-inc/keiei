@@ -211,6 +211,13 @@ svg.i{width:24px;height:24px;display:block}
 .offer .chip span{background:#fff}
 .av svg{width:16px;height:16px;color:#fff}
 .phone .img svg{width:76px;height:76px;color:#fff;stroke-width:1.4}
+
+#contact{scroll-margin-top:96px}
+.formcard{max-width:680px;margin:14px auto 0;background:#fff;border-radius:12px;padding:8px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.formcard iframe{display:block;border:0;border-radius:8px;background:#fff}
+.formnote{font-size:12px;color:var(--ink2);text-align:center;padding:6px 8px 10px}
+.formnote a{color:var(--pink)}
+@media(max-width:820px){.formcard{padding:4px;border-radius:10px}.formcard iframe{height:1100px}}
 .fixed-cta .min{margin-bottom:4px}
 .offer .chips{grid-template-columns:repeat(3,1fr)}
 @media(max-width:820px){.offer .chips{grid-template-columns:1fr 1fr}}
@@ -236,7 +243,7 @@ footer{background:var(--ink);color:rgba(250,249,245,.7);padding:36px 0;text-alig
       <a href="#cases">導入ケース</a>
       <a href="#flow">始め方</a>
     </nav>
-    <a class="btn sm" href="https://docs.google.com/forms/d/e/1FAIpQLSeBoNiBIua2cA8Kpmyvvp78ZUT2XobSfLR0HSjv7vgcvcIdKA/viewform" target="_blank" rel="noopener">無料相談</a>
+    <a class="btn sm" href="#contact">無料相談</a>
   </div>
 </header>
 
@@ -252,7 +259,7 @@ footer{background:var(--ink);color:rgba(250,249,245,.7);padding:36px 0;text-alig
       <div class="cta-row">
         <div class="cta-box">
           <span class="min">＼ 約1分 ／</span>
-          <a class="btn lg" href="https://docs.google.com/forms/d/e/1FAIpQLSeBoNiBIua2cA8Kpmyvvp78ZUT2XobSfLR0HSjv7vgcvcIdKA/viewform" target="_blank" rel="noopener">無料相談を申し込む →</a>
+          <a class="btn lg" href="#contact">無料相談を申し込む →</a>
         </div>
         <a class="btn ghost" href="#cases">導入ケースを見る</a>
       </div>
@@ -441,7 +448,7 @@ footer{background:var(--ink);color:rgba(250,249,245,.7);padding:36px 0;text-alig
         <p>ご費用や進め方は、<br>無料相談でご案内します。</p>
         <div class="cta-box">
           <span class="min">＼ 約1分 ／</span>
-          <a class="btn lg" href="https://docs.google.com/forms/d/e/1FAIpQLSeBoNiBIua2cA8Kpmyvvp78ZUT2XobSfLR0HSjv7vgcvcIdKA/viewform" target="_blank" rel="noopener">無料相談を申し込む →</a>
+          <a class="btn lg" href="#contact">無料相談を申し込む →</a>
         </div>
       </div>
     </div>
@@ -499,9 +506,10 @@ footer{background:var(--ink);color:rgba(250,249,245,.7);padding:36px 0;text-alig
     <div class="eyebrow">Free Consultation</div>
     <h2>まずは無料で<br>ご相談ください</h2>
     <p class="lead">ネイルサロンの導入ケースをもとに、SNS運用でできることをご案内します。</p>
-    <div class="cta-box">
-      <span class="min">＼ 約1分 ／</span>
-      <a class="btn lg" href="https://docs.google.com/forms/d/e/1FAIpQLSeBoNiBIua2cA8Kpmyvvp78ZUT2XobSfLR0HSjv7vgcvcIdKA/viewform" target="_blank" rel="noopener">無料相談を申し込む →</a>
+    <span class="min">＼ 約1分で入力できます ／</span>
+    <div class="formcard">
+      <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeBoNiBIua2cA8Kpmyvvp78ZUT2XobSfLR0HSjv7vgcvcIdKA/viewform?embedded=true" title="無料相談お申し込みフォーム" loading="lazy" width="100%" height="1000" frameborder="0" marginheight="0" marginwidth="0">読み込んでいます…</iframe>
+      <p class="formnote">フォームが表示されない場合は <a href="https://docs.google.com/forms/d/e/1FAIpQLSeBoNiBIua2cA8Kpmyvvp78ZUT2XobSfLR0HSjv7vgcvcIdKA/viewform" target="_blank" rel="noopener">こちら</a> からお申し込みください。</p>
     </div>
   </div>
 </section>
@@ -515,7 +523,7 @@ footer{background:var(--ink);color:rgba(250,249,245,.7);padding:36px 0;text-alig
   </div>
 </footer>
 
-<div class="fixed-cta"><span class="min">＼ 約1分 ／</span><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeBoNiBIua2cA8Kpmyvvp78ZUT2XobSfLR0HSjv7vgcvcIdKA/viewform" target="_blank" rel="noopener">無料相談を申し込む</a></div>
+<div class="fixed-cta"><span class="min">＼ 約1分 ／</span><a class="btn" href="#contact">無料相談を申し込む</a></div>
 
 </body>
 </html>
