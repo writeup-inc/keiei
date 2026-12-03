@@ -536,26 +536,26 @@ footer{background:var(--ink);color:rgba(250,249,245,.7);padding:36px 0;text-alig
         <div class="fields">
           <div class="field">
             <label for="f-name">お名前<span class="req">必須</span></label>
-            <input id="f-name" name="entry.428714720" type="text" autocomplete="name" placeholder="例）山田 花子">
+            <input id="f-name" name="entry.556564359" type="text" autocomplete="name" placeholder="例）山田 花子">
             <p class="err">お名前を入力してください。</p>
           </div>
           <div class="field">
             <label for="f-company">会社名・サロン名<span class="opt">任意</span></label>
-            <input id="f-company" name="entry.951043047" type="text" autocomplete="organization" placeholder="例）ネイルサロン○○">
+            <input id="f-company" name="entry.559776117" type="text" autocomplete="organization" placeholder="例）ネイルサロン○○">
           </div>
           <div class="field">
             <label for="f-tel">電話番号<span class="req">必須</span></label>
-            <input id="f-tel" name="entry.1664674278" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）09012345678">
+            <input id="f-tel" name="entry.1523068517" type="tel" inputmode="tel" autocomplete="tel" placeholder="例）09012345678">
             <p class="err">電話番号を10〜11桁の数字で入力してください。</p>
           </div>
           <div class="field">
             <label for="f-mail">メールアドレス<span class="req">必須</span></label>
-            <input id="f-mail" name="entry.147619751" type="email" autocomplete="email" placeholder="例）info@example.com">
+            <input id="f-mail" name="entry.1390686407" type="email" autocomplete="email" placeholder="例）info@example.com">
             <p class="err">「@」を含むメールアドレスを入力してください。</p>
           </div>
           <div class="field full">
             <label for="f-time">連絡がつきやすい時間帯<span class="opt">任意</span></label>
-            <input id="f-time" name="entry.1823488526" type="text" placeholder="例）平日の午前中、18時以降 など">
+            <input id="f-time" name="entry.87097600" type="text" placeholder="例）平日の午前中、18時以降 など">
           </div>
         </div>
         <p class="form-error" id="formError">送信できませんでした。入力内容はそのまま残っています。通信環境をご確認のうえ、もう一度ボタンを押してください。</p>
@@ -575,8 +575,13 @@ footer{background:var(--ink);color:rgba(250,249,245,.7);padding:36px 0;text-alig
 
 <footer>
   <div class="wrap">
-    <div style="font-weight:700;margin-bottom:6px">ソーシャルマスター</div>
-    <div>© 2026 ソーシャルマスター ／ Instagram・X・Threads の公式の仕組みに準拠して運営しています。</div>
+    <div style="font-weight:700;margin-bottom:10px">ソーシャルマスター</div>
+    <div style="margin-bottom:14px">Instagram・X・Threads の公式の仕組みに準拠して運営しています。</div>
+    <div style="border-top:1px solid rgba(250,249,245,.18);padding-top:14px;line-height:1.9">
+      <div>提供会社：<a href="https://www.writeup.jp/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">株式会社ライトアップ</a>（https://www.writeup.jp/）</div>
+      <div>〒150-0002 東京都渋谷区渋谷2-15-1 渋谷クロスタワー32F</div>
+    </div>
+    <div style="margin-top:14px;font-size:11px;opacity:.75">© Writeup Co., Ltd. All rights reserved.</div>
   </div>
 </footer>
 
@@ -584,7 +589,7 @@ footer{background:var(--ink);color:rgba(250,249,245,.7);padding:36px 0;text-alig
 
 <script>
 (function(){
-var FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSeBoNiBIua2cA8Kpmyvvp78ZUT2XobSfLR0HSjv7vgcvcIdKA/formResponse';
+var FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSeI8NOgv9gmOzqm-gPe9YMl2Kk1CMk12z7Ks36aCf9I3adaCw/formResponse';
 var form=document.getElementById('applyForm'),btn=document.getElementById('submitBtn'),ferr=document.getElementById('formError');
 function digits(v){return v.replace(/[０-９]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-65248)}).replace(/[^0-9]/g,'');}
 var rules={
